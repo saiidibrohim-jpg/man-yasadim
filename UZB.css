@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;   
+}
+header{
+    background-image: url('https://miro.medium.com/v2/da:true/resize:fit:1200/0*7ALQddFuJt6r2_gO');
+    width: 100%;
+    height: 110vh;
+    object-fit: cover;
+}
+.navbar {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 30px;
+  padding: 15px 40px;
+  background: transparent;
+}
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: white;
+}
+
+.menu li a:hover {
+  color: blue;
+}
+
+.btn-contact {
+  background: #e63946;
+  color: white;
+  padding: 8px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.btn-contact:hover {
+  border: 2px solid white;
+  background-color: black;
+}
+main{
+    margin-top: 120px;
+}
+main > p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+}

@@ -1,0 +1,267 @@
+*{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;   
+}
+header{
+    background-image: url('https://miro.medium.com/v2/da:true/resize:fit:1200/0*7ALQddFuJt6r2_gO');
+    width: 100%;
+    height: 110vh;
+    object-fit: cover;
+}
+.navbar {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 30px;
+  padding: 15px 40px;
+  background: transparent;
+}
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 30px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: white;
+}
+
+.menu li a:hover {
+  color: blue;
+}
+
+.btn-contact {
+  background: #e63946;
+  color: white;
+  padding: 8px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+main{
+    margin-top: 120px;
+}
+main > p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px 30px;
+}
+
+.card {
+  text-align: center;
+  padding: 10px;
+}
+
+.card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+  margin: 0 auto;
+  max-width: 230px;
+}
+.main_div{
+
+  width: 100%;
+background-color: #F84646;
+}
+.main_div_h2{
+  font-family: Manrope;
+font-weight: 800;
+font-size: 48px;
+line-height: 64px;
+letter-spacing: 0%;
+text-align: center;
+color: white;
+
+}
+.main_div_p{
+  font-family: Manrope;
+font-weight: 400;
+font-size: 18px;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: center;
+color: white;
+}
+.main_div2{
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+ padding: 30px;
+}
+.main_div2_p{
+  color: white;
+  font-family: Manrope;
+font-weight: 700;
+font-size: 16px;
+line-height: 21.5px;
+letter-spacing: 0%;
+width: 129px;
+}
+.main_div2_pp{
+  color: white;
+  width: 141px;
+}
+.main_div2_ppp{
+  width: 175px;
+  color: white;
+}
+.main_div2_pppp{
+  color: white;
+  width: 160px;
+}
+.gadoylar_uchun{
+  display: flex;
+}
+.g_1{
+flex: 1;
+}
+.g_2{
+  flex: 1;
+}
+.containerr6{
+  width: 85%;
+  margin: 0 auto;
+}
+.cardd{
+ 
+  text-align: center;
+  width: 170px;
+  height: auto;
+  border: 2px black;
+  padding: 30px 0;
+  border-radius: 20px;
+}
+.cardss{
+  row-gap: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.g_2_h2{
+  font-family: Manrope;
+font-weight: 700;
+font-size: 64px;
+line-height: 76px;
+letter-spacing: 0%;
+
+}
+.ggg{
+  font-family: Manrope;
+font-weight: 400;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 0%;
+
+}
+.button_1{
+width: 160px;
+height: 48px;
+background-color: #F84646;
+color: white;
+display: flex;
+align-items: center;
+justify-content: center;
+border: 1px solid white;
+border-radius: 10px;
+font-family: Manrope;
+font-weight: 600;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+
+}
+
+.footer_h4{
+  color: white;
+  font-family: Inter;
+font-weight: 700;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+font-variant-numeric-figure: lining-nums;
+font-variant-numeric-spacing: proportional-nums;
+
+}
+.footerr{
+  width: 100%;
+  height: 480px;
+  background-color: #F8464A;
+}
+
+.footer_p{
+  color: white;
+  font-family: Inter;
+font-weight: 400;
+font-size: 16px;
+line-height: 32px;
+letter-spacing: 0%;
+
+}
+.sss{
+  display: flex;
+  gap: 16px;
+  justify-content: end;
+  align-items: end;
+}
+.div_button{
+ 
+width: 160px;
+height: 48px;
+background-color: #F84646;
+color: white;
+display: flex;
+align-items: center;
+justify-content: center;
+border: 1px solid white;
+border-radius: 10px;
+font-family: Manrope;
+font-weight: 600;
+font-size: 14px;
+line-height: 24px;
+letter-spacing: 0%;
+}
+.div_h2{
+  font-family: Manrope;
+font-weight: 800;
+font-size: 48px;
+line-height: 32px;
+letter-spacing: 0px;
+text-align: center;
+}
+
+
+
+
+
+
+
+
+@media (max-witdth:1024px){
+
+}
